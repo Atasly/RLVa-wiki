@@ -5,9 +5,18 @@ site_url: https://your-username.github.io/rlva-wiki/
 theme:
   name: material
   palette:
-    scheme: default
-    primary: deep purple
-    accent: amber
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
   features:
     - navigation.tabs
     - navigation.sections
