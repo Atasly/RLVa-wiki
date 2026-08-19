@@ -1,0 +1,57 @@
+site_name: RLVa Wiki
+site_description: Documentation for RLVa - Extended RLV implementation for Second Life
+site_url: https://your-username.github.io/rlva-wiki/
+
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: deep purple
+    accent: amber
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Enabling RLVa: getting-started/enabling-rlva.md
+    - RLV vs RLVa: getting-started/rlv-vs-rlva.md
+  - Command Reference:
+    - Version Checking: command-reference/version-checking.md
+    - Movement: command-reference/movement.md
+    - Camera & View: command-reference/camera-view.md
+    - Chat & IM: command-reference/chat-im.md
+    - Teleportation: command-reference/teleportation.md
+    - Clothing & Attachments: command-reference/clothing-attachments.md
+    - Sitting: command-reference/sitting.md
+    - Touch: command-reference/touch.md
+    - Location & Names: command-reference/location-names.md
+    - Inventory & Shared Folders: command-reference/inventory-shared.md
+    - Viewer Control: command-reference/viewer-control.md
+    - Group: command-reference/group.md
+    - RLVa-Specific Commands: command-reference/rlva-specific.md
+    - Visual Effects (@setsphere): command-reference/setsphere-visual-effects.md
+  - Features:
+    - Shared Folders (#RLV): features/shared-folders.md
+    - Relay: features/relay.md
+    - Deep Notes: features/deep-notes.md
+    - Nostrip: features/nostrip.md
+  - Configuration:
+    - Debug Settings: configuration/debug-settings.md
+    - Troubleshooting: configuration/troubleshooting.md
+  - FAQ: faq.md
+  - Tips & IM Commands: tips.md
+  - Viewers: viewers.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+  - tables
