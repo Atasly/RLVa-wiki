@@ -1,3 +1,6 @@
+# Website
+site/*
+
 # Extracted/source reference files (not part of the wiki)
 extracted_*.txt
 *.htm
