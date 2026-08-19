@@ -1,0 +1,9 @@
+# Extracted/source reference files (not part of the wiki)
+extracted_*.txt
+*.htm
+*_files/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
