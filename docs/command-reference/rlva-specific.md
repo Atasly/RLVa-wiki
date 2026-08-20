@@ -6,7 +6,7 @@ Commands unique to RLVa that are not in the standard RLV documentation.
     These commands are specific to RLVa (Kitty Barnett's implementation) and are not available in standard RLV viewers.
 
 !!! info "Icon Legend"
-    🧪 Experimental — requires `RLVaExperimentalCommands` setting · *Version info shown inline after each heading.*
+    🧪 Experimental in RLVa — requires `RLVaExperimentalCommands` setting (enabled by default in Firestorm/Alchemy). Standard in RLV (Kokua). · *Version info shown inline after each heading.*
 
 ---
 

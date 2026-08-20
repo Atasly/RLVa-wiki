@@ -39,14 +39,17 @@ While the original RLV is maintained by Marine Kelley and used by viewers like R
 ## Source Code Verification
 
 !!! info "Verified Against Source"
-    This wiki has been cross-referenced against two viewer codebases. Command registrations are **identical** between both — same commands, same flags, same behavior.
+    This wiki has been cross-referenced against three viewer codebases.
 
-    | Viewer | Version | RLVa Version | Source |
-    |--------|---------|-------------|--------|
-    | Firestorm | 7.2.5.81383 | 2.4.2 | [GitHub](https://github.com/FirestormViewer/phoenix-firestorm) |
-    | Alchemy | 7.1.9.2516-beta | 2.5.0 | [GitHub](https://github.com/AlchemyViewer/Alchemy) |
+    | Viewer | Version | RLV/RLVa Version | Type | Source |
+    |--------|---------|-----------------|------|--------|
+    | Firestorm | 7.2.5.81383 | RLVa 2.4.2 | RLVa | [GitHub](https://github.com/FirestormViewer/phoenix-firestorm) |
+    | Alchemy | 7.1.9.2516-beta | RLVa 2.5.0 | RLVa | [GitHub](https://github.com/AlchemyViewer/Alchemy) |
+    | Kokua | MKRLV branch | RLV 2.09.35.00 | RLV | [GitHub](https://github.com/NickyD/Kokua) |
 
-    Commands marked as **EXPERIMENTAL** (🧪) require the `RLVaExperimentalCommands` debug setting to be enabled. Other viewers or versions may differ.
+    **Kokua** ships in three variants: *No RLV* (no RLV support), *RLV* (standard RestrainedLove), and *FTRLv* (full-time RLV, v26_2_0_62339). This wiki was verified against the RLV branch (`Kokua-MKRLV`).
+
+    Commands marked with 🧪 are experimental in RLVa (require `RLVaExperimentalCommands`, enabled by default in Firestorm/Alchemy) but standard in RLV (Kokua). Commands marked *(RLV only)* are not available in RLVa viewers.
 
 ## Sources
 

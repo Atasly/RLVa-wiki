@@ -27,11 +27,14 @@ Pushes to `main` automatically build and deploy to GitHub Pages via the workflow
 
 ## Source Code Reference
 
-This wiki has been cross-referenced against two viewer codebases:
+This wiki has been cross-referenced against three viewer codebases:
 
-| Viewer | Version | RLVa Version |
-|--------|---------|-------------|
-| Firestorm | 7.2.5.81383 | 2.4.2 |
-| Alchemy | 7.1.9.2516-beta | 2.5.0 |
+| Viewer | Version | RLV/RLVa Version | Type |
+|--------|---------|-----------------|------|
+| Firestorm | 7.2.5.81383 | RLVa 2.4.2 | RLVa |
+| Alchemy | 7.1.9.2516-beta | RLVa 2.5.0 | RLVa |
+| Kokua | MKRLV branch | RLV 2.09.35.00 | RLV |
 
-Command registrations are identical between both viewers. Command availability, flags, and behavior may differ in other viewers or versions.
+**Kokua** ships in three variants: *No RLV* (no RLV support), *RLV* (standard RestrainedLove), and *FTRLv* (full-time RLV, v26_2_0_62339). This wiki was verified against the RLV branch (`Kokua-MKRLV`).
+
+Command availability, flags, and behavior may differ in other viewers or versions.

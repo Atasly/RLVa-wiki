@@ -36,6 +36,17 @@ Locks the attachment point empty. Existing objects can be detached, but nothing 
 
 Locks the attachment point full. Existing objects become undetachable. If no point specified, all points are affected.
 
+### @defaultwear *(RLV only — Kokua)*
+
+```
+@defaultwear=<y/n>
+```
+
+When denied (`@defaultwear=n`), prevents the viewer's default "Wear" action from context menus on items without a specific attachment point. Scripted `@attach` commands are unaffected.
+
+!!! note
+    Not available in RLVa viewers (Firestorm, Alchemy). Kokua (RLV) only.
+
 ## Force Commands
 
 ### @detach (force)

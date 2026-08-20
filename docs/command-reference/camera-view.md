@@ -6,7 +6,7 @@ Commands controlling camera behavior and view restrictions.
     Based on [Camera Commands](https://wiki.catznip.com/index.php?title=Camera_Commands) from the Catznip Wiki and [RLV API Specification](https://wiki.secondlife.com/wiki/LSL_Protocol/RestrainedLoveAPI).
 
 !!! info "Icon Legend"
-    🧪 Experimental — requires `RLVaExperimentalCommands` setting · ⚠️ Deprecated — will be removed in future versions · *Version info shown inline after each heading.*
+    🧪 Experimental in RLVa — requires `RLVaExperimentalCommands` setting (enabled by default in Firestorm/Alchemy). Standard in RLV (Kokua). · ⚠️ Deprecated — will be removed in future versions · *Version info shown inline after each heading.*
 
 ---
 
@@ -346,7 +346,7 @@ Synonym for `@camtextures`.
 
 ## Camera Queries 🧪
 
-*All camera query commands require `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
+*All camera query commands require `RLVaExperimentalCommands` (Firestorm 7.2.5.81383). Commands marked RLV-only are not available in RLVa viewers.*
 
 | Command | Description |
 |---------|-------------|
@@ -357,13 +357,16 @@ Synonym for `@camtextures`.
 | `@getcam_fov=<channel>` | Get current FOV |
 | `@getcam_avdist=<channel>` | Get current camera-avatar distance |
 | `@getcam_textures=<channel>` | Get current forced texture UUID |
+| `@getcam_zoommin=<channel>` | Get minimum zoom level *(RLV only — Kokua)* |
+| `@getcam_zoommax=<channel>` | Get maximum zoom level *(RLV only — Kokua)* |
+| `@getcam_zoom=<channel>` | Get current zoom level *(RLV only — Kokua)* |
 
 ---
 
 ## RLVa-Specific Camera Commands
 
 !!! note "RLVa-specific"
-    The following commands are RLVa-specific and not in standard RLV documentation.
+    These commands are unique to RLVa and not available in standard RLV (Kokua).
 
 ### @setcam_mouselook
 

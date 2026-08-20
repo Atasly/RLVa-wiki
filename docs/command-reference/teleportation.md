@@ -3,7 +3,7 @@
 Commands controlling teleportation behavior.
 
 !!! info "Icon Legend"
-    🧪 Experimental — requires `RLVaExperimentalCommands` setting · *Version info shown inline after each heading.*
+    🧪 Experimental in RLVa — requires `RLVaExperimentalCommands` setting (enabled by default in Firestorm/Alchemy). Standard in RLV (Kokua). · *Version info shown inline after each heading.*
 
 ---
 
