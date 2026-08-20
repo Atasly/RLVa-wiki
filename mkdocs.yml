@@ -59,6 +59,7 @@ nav:
 markdown_extensions:
   - pymdownx.highlight
   - pymdownx.superfences
+  - pymdownx.tilde
   - admonition
   - pymdownx.details
   - attr_list
