@@ -5,6 +5,9 @@ Commands unique to RLVa that are not in the standard RLV documentation.
 !!! note "RLVa-specific"
     These commands are specific to RLVa (Kitty Barnett's implementation) and are not available in standard RLV viewers.
 
+!!! info "Icon Legend"
+    🧪 Experimental — requires `RLVaExperimentalCommands` setting · *Version info shown inline after each heading.*
+
 ---
 
 ## Camera Commands
@@ -26,16 +29,13 @@ Changes the default camera offset (same effect as `CameraOffsetRearView` debug s
 
 Controls the eye offset scale.
 
-### @setcam_focus
+### @setcam_focus 🧪
 
 ```lsl
 @setcam_focus<agent|object|position>[;<distance>;<direction>]=force
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Moves the camera and focus to the specified position.
 
@@ -53,17 +53,14 @@ Moves the camera and focus to the specified position.
 
 Changes the default camera focus offset (same effect as `FocusOffsetRearView` debug setting).
 
-### @setcam_mode
+### @setcam_mode 🧪
 
 ```lsl
 @setcam_mode=<y/n>
 @setcam_mode=<value>=force
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls the camera mode.
 
@@ -75,26 +72,22 @@ Controls the camera mode.
 
 Controls mouselook behavior.
 
-### @setcam_origindistmin / @setcam_origindistmax
+### @setcam_origindistmin / @setcam_origindistmax 🧪
 
 ```lsl
 @setcam_origindistmin=<y/n>
 @setcam_origindistmax=<y/n>
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls the focus distance limits.
 
 ---
 
-## Camera Queries
+## Camera Queries 🧪
 
-!!! warning "EXPERIMENTAL"
-    All camera query commands require `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*All camera query commands require `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 ### @getcam_avdist
 
@@ -302,55 +295,43 @@ When non-zero, modifier changes transition smoothly over the specified duration 
 
 ## View Commands
 
-### @viewtransparent
+### @viewtransparent 🧪
 
 ```lsl
 @viewtransparent=<y/n>
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls transparent rendering mode.
 
-### @viewwireframe
+### @viewwireframe 🧪
 
 ```lsl
 @viewwireframe=<y/n>
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls wireframe rendering mode.
 
-### @showself
+### @showself 🧪
 
 ```lsl
 @showself=<y/n>
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls whether the avatar's own name tag is shown.
 
-### @showselfhead
+### @showselfhead 🧪
 
 ```lsl
 @showselfhead=<y/n>
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls whether the avatar's own head is shown.
 
@@ -358,37 +339,45 @@ Controls whether the avatar's own head is shown.
 
 ## Inventory Commands
 
-### @getattachnames
+### @getattachnames 🧪
 
 ```lsl
 @getattachnames=<channel_number>
 ```
 
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
+
 Returns attachment point names.
 
-### @getoutfitnames
+### @getoutfitnames 🧪
 
 ```lsl
 @getoutfitnames=<channel_number>
 ```
 
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
+
 Returns clothing layer names.
 
-### @getaddattachnames / @getremattachnames
+### @getaddattachnames / @getremattachnames 🧪
 
 ```lsl
 @getaddattachnames=<channel_number>
 @getremattachnames=<channel_number>
 ```
 
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
+
 Returns names for add/remove attachment restrictions.
 
-### @getaddoutfitnames / @getremoutfitnames
+### @getaddoutfitnames / @getremoutfitnames 🧪
 
 ```lsl
 @getaddoutfitnames=<channel_number>
 @getremoutfitnames=<channel_number>
 ```
+
+*Requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Returns names for add/remove outfit restrictions.
 

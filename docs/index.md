@@ -38,8 +38,15 @@ While the original RLV is maintained by Marine Kelley and used by viewers like R
 
 ## Source Code Verification
 
-!!! info "Firestorm 7.2.5.81383"
-    This wiki has been cross-referenced against the **Firestorm 7.2.5.81383** source code. Command availability, flags, and behavior may differ in other viewers or Firestorm versions. Commands marked as **EXPERIMENTAL** in the source require the `RLVaExperimentalCommands` debug setting to be enabled.
+!!! info "Verified Against Source"
+    This wiki has been cross-referenced against two viewer codebases. Command registrations are **identical** between both — same commands, same flags, same behavior.
+
+    | Viewer | Version | RLVa Version | Source |
+    |--------|---------|-------------|--------|
+    | Firestorm | 7.2.5.81383 | 2.4.2 | [GitHub](https://github.com/FirestormViewer/phoenix-firestorm) |
+    | Alchemy | 7.1.9.2516-beta | 2.5.0 | [GitHub](https://github.com/AlchemyViewer/Alchemy) |
+
+    Commands marked as **EXPERIMENTAL** (🧪) require the `RLVaExperimentalCommands` debug setting to be enabled. Other viewers or versions may differ.
 
 ## Sources
 

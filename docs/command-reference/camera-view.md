@@ -5,6 +5,9 @@ Commands controlling camera behavior and view restrictions.
 !!! info "Source"
     Based on [Camera Commands](https://wiki.catznip.com/index.php?title=Camera_Commands) from the Catznip Wiki and [RLV API Specification](https://wiki.secondlife.com/wiki/LSL_Protocol/RestrainedLoveAPI).
 
+!!! info "Icon Legend"
+    🧪 Experimental — requires `RLVaExperimentalCommands` setting · ⚠️ Deprecated — will be removed in future versions · *Version info shown inline after each heading.*
+
 ---
 
 ## @setcam — Camera Lock
@@ -13,7 +16,7 @@ Commands controlling camera behavior and view restrictions.
 @setcam=<n|y>
 ```
 
-**Version:** RLVa-only
+*RLVa-only*
 
 Only one object can hold this lock at a time. When an object holds the lock, all camera commands from all other objects are ignored. When released, all other camera behaviors are restored.
 
@@ -29,7 +32,7 @@ Debug output shows "locked" as the failure message on subsequent attempts.
 @setcam_eyeoffset[:<vector3>]=force
 ```
 
-**Version:** RLVa-only
+*RLVa-only*
 
 Changes the default camera offset (same effect as changing the `CameraOffsetRearView` debug setting, but without modifying the setting).
 
@@ -47,16 +50,13 @@ Changes the default camera offset (same effect as changing the `CameraOffsetRear
 
 ---
 
-### @setcam_focus
+### @setcam_focus 🧪
 
 ```lsl
 @setcam_focus<agent|object|position>[;<distance>;<direction>]=force
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*RLVa — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Moves the camera and focus to the specified position. The user can still change focus afterwards.
 
@@ -96,7 +96,7 @@ Focus on a location (camera at <128,128,75> looking down):
 @setcam_focusoffset[:<vector3>]=force
 ```
 
-**Version:** RLVa-only
+*RLVa-only*
 
 Changes the default camera focus offset (same effect as changing the `FocusOffsetRearView` debug setting).
 
@@ -121,7 +121,7 @@ Changes the default camera focus offset (same effect as changing the `FocusOffse
 @setcam_eyeoffsetscale=<value>=force
 ```
 
-**Version:** RLVa-only
+*RLVa-only*
 
 Controls the eye offset scale parameter.
 
@@ -129,29 +129,23 @@ Controls the eye offset scale parameter.
 
 ## Camera Zoom
 
-### @camzoommax
+### @camzoommax ⚠️
 
 ```lsl
 @camzoommax:<max_multiplier>=<y/n>
 ```
 
-**Version:** v2.9
-
-!!! danger "DEPRECATED"
-    Deprecated in Firestorm 7.2.5.81383. Use `@setcam_fovmax` instead.
+*v2.9 — deprecated in Firestorm 7.2.5.81383. Use `@setcam_fovmax` instead.*
 
 Prevents zooming in beyond `<max_multiplier>` (default: 1.0). Multiple objects: retains smallest value.
 
-### @camzoommin
+### @camzoommin ⚠️
 
 ```lsl
 @camzoommin:<min_multiplier>=<y/n>
 ```
 
-**Version:** v2.9
-
-!!! danger "DEPRECATED"
-    Deprecated in Firestorm 7.2.5.81383. Use `@setcam_fovmin` instead.
+*v2.9 — deprecated in Firestorm 7.2.5.81383. Use `@setcam_fovmin` instead.*
 
 Prevents zooming out beyond `<min_multiplier>` (default: 1.0). Multiple objects: retains highest value.
 
@@ -161,7 +155,7 @@ Prevents zooming out beyond `<min_multiplier>` (default: 1.0). Multiple objects:
 @setcam_fovmin:<angle>=<n|y>
 ```
 
-**Version:** v2.9.20
+*v2.9.20*
 
 Limit the user's FOV angle to a minimum value (angle in radians). Setting `@setcam_fovmin` and `@setcam_fovmax` to the same value locks the FOV.
 
@@ -177,7 +171,7 @@ Limit the user's FOV angle to a minimum value (angle in radians). Setting `@setc
 @setcam_fovmax:<angle>=<n|y>
 ```
 
-**Version:** v2.9.20
+*v2.9.20*
 
 Limit the user's FOV angle to a maximum value (angle in radians). Setting `@setcam_fovmin` and `@setcam_fovmax` to the same value locks the FOV.
 
@@ -187,16 +181,13 @@ Limit the user's FOV angle to a maximum value (angle in radians). Setting `@setc
 @setcam_fovmax:1.57=n
 ```
 
-### @setcam_fov
+### @setcam_fov 🧪
 
 ```lsl
 @setcam_fov:<angle>=force
 ```
 
-**Version:** v2.9.20
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*v2.9.20 — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Forces the camera to zoom to a specific FOV value (angle in radians). Does not restrict further zooming.
 
@@ -210,7 +201,7 @@ Forces the camera to zoom to a specific FOV value (angle in radians). Does not r
 @camdistmax:<max_distance>=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Prevents moving the camera too far from the avatar. Setting to 0 forces mouselook. Multiple objects: retains smallest value.
 
@@ -220,7 +211,7 @@ Prevents moving the camera too far from the avatar. Setting to 0 forces mouseloo
 @setcam_avdistmax:<max_distance>=<y/n>
 ```
 
-**Version:** v2.9.20
+*v2.9.20*
 
 Synonym for `@camdistmax`.
 
@@ -230,7 +221,7 @@ Synonym for `@camdistmax`.
 @camdistmin:<min_distance>=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Prevents moving the camera too close to the avatar. Values > 0 force mouselook exit. Multiple objects: retains highest value.
 
@@ -240,7 +231,7 @@ Prevents moving the camera too close to the avatar. Values > 0 force mouselook e
 @setcam_avdistmin:<min_distance>=<y/n>
 ```
 
-**Version:** v2.9.20
+*v2.9.20*
 
 Synonym for `@camdistmin`.
 
@@ -255,7 +246,7 @@ Synonym for `@camdistmin`.
 @camdrawmax:<max_distance>=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Creates concentric spheres with increasing opacity from `@camdrawmin` to `@camdrawmax`.
 
@@ -269,7 +260,7 @@ Creates concentric spheres with increasing opacity from `@camdrawmin` to `@camdr
 @camdrawalphamax:<max_alpha>=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Controls opacity range for the visual fog effect.
 
@@ -279,7 +270,7 @@ Controls opacity range for the visual fog effect.
 @camdrawcolor:<red>;<green>;<blue>=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Sets the fog color (values 0.0-1.0). Multiple objects: colors are mixed.
 
@@ -293,7 +284,7 @@ Sets the fog color (values 0.0-1.0). Multiple objects: colors are mixed.
 @camunlock=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Prevents unlocking the camera from the avatar (no Alt focus or orbit).
 
@@ -303,7 +294,7 @@ Prevents unlocking the camera from the avatar (no Alt focus or orbit).
 @setcam_unlock=<y/n>
 ```
 
-**Version:** v2.9.20
+*v2.9.20*
 
 Synonym for `@camunlock`.
 
@@ -317,7 +308,7 @@ Synonym for `@camunlock`.
 @setcam_avdist:<distance>=<y/n>
 ```
 
-**Version:** RLVa
+*RLVa*
 
 Sets the silhouette distance — the distance at which nearby avatars turn into pitch-black silhouettes. This is a modifier that can be stacked (highest value wins).
 
@@ -327,7 +318,7 @@ Sets the silhouette distance — the distance at which nearby avatars turn into 
 @camavdist:<distance>=<y/n>
 ```
 
-**Version:** v2.9
+*v2.9*
 
 Makes avatars beyond specified distance appear visually muted (pitch black).
 
@@ -337,7 +328,7 @@ Makes avatars beyond specified distance appear visually muted (pitch black).
 @camtextures[:texture_uuid]=<y/n>
 ```
 
-**Version:** v2.9 (UUID parameter added in v2.9.20)
+*v2.9 (UUID parameter added in v2.9.20)*
 
 Ignores all world textures except avatar attachments, skins, and clothes. Materials are untouched. Optional UUID displays that texture everywhere instead of gray.
 
@@ -347,26 +338,25 @@ Ignores all world textures except avatar attachments, skins, and clothes. Materi
 @setcam_textures[:texture_uuid]=<y/n>
 ```
 
-**Version:** v2.9.20
+*v2.9.20*
 
 Synonym for `@camtextures`.
 
 ---
 
-## Camera Queries
+## Camera Queries 🧪
 
-!!! warning "EXPERIMENTAL"
-    All camera query commands require `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*All camera query commands require `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
-| Command | Version | Description |
-|---------|---------|-------------|
-| `@getcam_avdistmin=<channel>` | v2.9.20 | Get minimum camera distance |
-| `@getcam_avdistmax=<channel>` | v2.9.20 | Get maximum camera distance |
-| `@getcam_fovmin=<channel>` | v2.9.20 | Get minimum FOV |
-| `@getcam_fovmax=<channel>` | v2.9.20 | Get maximum FOV |
-| `@getcam_fov=<channel>` | v2.9.20 | Get current FOV |
-| `@getcam_avdist=<channel>` | RLVa | Get current camera-avatar distance |
-| `@getcam_textures=<channel>` | RLVa | Get current forced texture UUID |
+| Command | Description |
+|---------|-------------|
+| `@getcam_avdistmin=<channel>` | Get minimum camera distance |
+| `@getcam_avdistmax=<channel>` | Get maximum camera distance |
+| `@getcam_fovmin=<channel>` | Get minimum FOV |
+| `@getcam_fovmax=<channel>` | Get maximum FOV |
+| `@getcam_fov=<channel>` | Get current FOV |
+| `@getcam_avdist=<channel>` | Get current camera-avatar distance |
+| `@getcam_textures=<channel>` | Get current forced texture UUID |
 
 ---
 
@@ -383,31 +373,25 @@ Synonym for `@camtextures`.
 
 Controls mouselook behavior.
 
-### @setcam_mode
+### @setcam_mode 🧪
 
 ```lsl
 @setcam_mode=<y/n>
 @setcam_mode=<value>=force
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*RLVa — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls the camera mode.
 
-### @setcam_origindistmin / @setcam_origindistmax
+### @setcam_origindistmin / @setcam_origindistmax 🧪
 
 ```lsl
 @setcam_origindistmin=<y/n>
 @setcam_origindistmax=<y/n>
 ```
 
-**Version:** RLVa
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*RLVa — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Controls the focus distance limits.
 

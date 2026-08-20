@@ -29,7 +29,7 @@ When typed in an IM window, the viewer replies with the complete list of RLV res
 ### @stopim
 
 ```
-@cstopim
+@stopim
 ```
 
 **Added:** RLV 2.9.19
@@ -168,16 +168,13 @@ llOwnerSay("@version=-999");
 
 These commands are not part of the official RLV specification but are supported by some viewers.
 
-### @allowidle
+### @allowidle 🧪
 
 ```lsl
 @allowidle=<y/n>
 ```
 
-**Version:** Unofficial
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*Unofficial — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 When prevented, the user is unable to disable the automatic Away/AFK idle indicator. If the idle timeout has been set to zero, the default timeout of 30 minutes is used.
 

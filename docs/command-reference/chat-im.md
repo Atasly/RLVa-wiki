@@ -2,6 +2,11 @@
 
 Commands controlling chat, emotes, and instant messages.
 
+!!! info "Icon Legend"
+    🧪 Experimental — requires `RLVaExperimentalCommands` setting · *Version info shown inline after each heading.*
+
+---
+
 ## Chat Commands
 
 ### @sendchat
@@ -10,7 +15,7 @@ Commands controlling chat, emotes, and instant messages.
 @sendchat=<y/n>
 ```
 
-**Version:** v1.0b
+*v1.0b*
 
 Prevents typing on channel 0. Emotes and `/` messages go through but are truncated (30 chars for emotes, 15 for `/` messages). Special signs and content after `.` are discarded.
 
@@ -20,7 +25,7 @@ Prevents typing on channel 0. Emotes and `/` messages go through but are truncat
 @chatshout=<y/n>
 ```
 
-**Version:** v1.15
+*v1.15*
 
 Forces normal chat even when user tries to shout.
 
@@ -30,7 +35,7 @@ Forces normal chat even when user tries to shout.
 @chatnormal=<y/n>
 ```
 
-**Version:** v1.15
+*v1.15*
 
 Forces whisper even when user tries to shout or chat normally.
 
@@ -40,7 +45,7 @@ Forces whisper even when user tries to shout or chat normally.
 @chatwhisper=<y/n>
 ```
 
-**Version:** v1.15
+*v1.15*
 
 Forces normal chat even when user tries to whisper.
 
@@ -50,7 +55,7 @@ Forces normal chat even when user tries to whisper.
 @redirchat:<channel_number>=<rem/add>
 ```
 
-**Version:** v1.16
+*v1.16*
 
 Redirects public channel (`/0`) messages to a private channel. Does not apply to emotes.
 
@@ -63,7 +68,7 @@ Redirects public channel (`/0`) messages to a private channel. Does not apply to
 @recvchat=<y/n>
 ```
 
-**Version:** v1.0b
+*v1.0b*
 
 Prevents hearing public chat (emotes still visible).
 
@@ -73,7 +78,7 @@ Prevents hearing public chat (emotes still visible).
 @recvchat_sec=<y/n>
 ```
 
-**Version:** v1.21
+*v1.21*
 
 Secure version — only accepts exceptions from the same object.
 
@@ -83,7 +88,7 @@ Secure version — only accepts exceptions from the same object.
 @recvchat:<UUID>=<rem/add>
 ```
 
-**Version:** v1.01
+*v1.01*
 
 Adds exception to hear chat from a specific avatar.
 
@@ -93,20 +98,17 @@ Adds exception to hear chat from a specific avatar.
 @recvchatfrom:<UUID>=<y/n>
 ```
 
-**Version:** v2.3 / v1.25
+*v2.3 / v1.25*
 
 Prevents hearing chat from a specific avatar.
 
-### @sendgesture
+### @sendgesture 🧪
 
 ```lsl
 @sendgesture=<y/n>
 ```
 
-**Version:** v2.9.20
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*v2.9.20 — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Prevents sending gestures (chat, animation, sound).
 
@@ -120,7 +122,7 @@ Prevents sending gestures (chat, animation, sound).
 @emote=<rem/add>
 ```
 
-**Version:** v1.01
+*v1.01*
 
 Adds exception to prevent emote truncation.
 
@@ -130,7 +132,7 @@ Adds exception to prevent emote truncation.
 @rediremote:<channel_number>=<rem/add>
 ```
 
-**Version:** v1.19
+*v1.19*
 
 Redirects emotes on public channel to a private channel.
 
@@ -140,7 +142,7 @@ Redirects emotes on public channel to a private channel.
 @recvemote=<y/n>
 ```
 
-**Version:** v1.19
+*v1.19*
 
 Prevents seeing emotes in public chat.
 
@@ -150,7 +152,7 @@ Prevents seeing emotes in public chat.
 @recvemotefrom:<UUID>=<y/n>
 ```
 
-**Version:** v2.4
+*v2.4*
 
 Prevents seeing emotes from a specific avatar.
 
@@ -160,7 +162,7 @@ Prevents seeing emotes from a specific avatar.
 @recvemote_sec=<y/n>
 ```
 
-**Version:** v1.21
+*v1.21*
 
 Secure version — only accepts exceptions from the same object.
 
@@ -170,7 +172,7 @@ Secure version — only accepts exceptions from the same object.
 @recvemote:<UUID>=<rem/add>
 ```
 
-**Version:** v1.19
+*v1.19*
 
 Adds exception to see emotes from a specific avatar.
 
@@ -184,7 +186,7 @@ Adds exception to see emotes from a specific avatar.
 @sendchannel[:<channel>]=<y/n>
 ```
 
-**Version:** v1.10
+*v1.10*
 
 Prevents sending on private channels. Specifying a channel creates an exception.
 
@@ -194,33 +196,27 @@ Prevents sending on private channels. Specifying a channel creates an exception.
 @sendchannel_sec[:<channel>]=<y/n>
 ```
 
-**Version:** v1.10
+*v1.10*
 
 Secure version — only accepts exceptions from the same object.
 
-### @sendchannel_except
+### @sendchannel_except 🧪
 
 ```lsl
 @sendchannel_except:<channel>=<y/n>
 ```
 
-**Version:** v2.9.20
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*v2.9.20 — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Prevents sending messages on the specified channel.
 
-### @sendchannel_except_sec
+### @sendchannel_except_sec 🧪
 
 ```lsl
 @sendchannel_except_sec:<channel>=<y/n>
 ```
 
-**Version:** v2.9.20
-
-!!! warning "EXPERIMENTAL"
-    Requires `RLVaExperimentalCommands` to be enabled (Firestorm 7.2.5.81383).
+*v2.9.20 — requires `RLVaExperimentalCommands` (Firestorm 7.2.5.81383).*
 
 Secure version — only accepts exceptions from the same object.
 
@@ -234,7 +230,7 @@ Secure version — only accepts exceptions from the same object.
 @sendim=<y/n>
 ```
 
-**Version:** v1.0b
+*v1.0b*
 
 Prevents sending IMs. A bogus message is sent to the receiver.
 
@@ -244,7 +240,7 @@ Prevents sending IMs. A bogus message is sent to the receiver.
 @sendim_sec=<y/n>
 ```
 
-**Version:** v1.21
+*v1.21*
 
 Secure version — only accepts exceptions from the same object.
 
@@ -254,7 +250,7 @@ Secure version — only accepts exceptions from the same object.
 @sendim:<UUID_or_group_name>=<rem/add>
 ```
 
-**Version:** v1.01 (group support added v2.9.29)
+*v1.01 (group support added v2.9.29)*
 
 Adds exception to send IMs to a specific avatar or group. Use `"allgroups"` for all groups.
 
@@ -264,7 +260,7 @@ Adds exception to send IMs to a specific avatar or group. Use `"allgroups"` for 
 @sendimto:<UUID_or_group_name>=<y/n>
 ```
 
-**Version:** v2.3 / v1.25 (group support added v2.9.29)
+*v2.3 / v1.25 (group support added v2.9.29)*
 
 Prevents sending IMs to a specific avatar or group.
 
@@ -274,7 +270,7 @@ Prevents sending IMs to a specific avatar or group.
 @startim=<y/n>
 ```
 
-**Version:** v2.6
+*v2.6*
 
 Prevents starting new IM sessions. Existing sessions are unaffected.
 
@@ -284,7 +280,7 @@ Prevents starting new IM sessions. Existing sessions are unaffected.
 @startim:<UUID>=<rem/add>
 ```
 
-**Version:** v2.6
+*v2.6*
 
 Adds exception to start IM session with a specific avatar.
 
@@ -294,7 +290,7 @@ Adds exception to start IM session with a specific avatar.
 @startimto:<UUID>=<y/n>
 ```
 
-**Version:** v2.6
+*v2.6*
 
 Prevents starting IM session with a specific avatar.
 
@@ -304,7 +300,7 @@ Prevents starting IM session with a specific avatar.
 @recvim=<y/n>
 ```
 
-**Version:** v1.0b
+*v1.0b*
 
 Prevents receiving IMs. Sender is notified.
 
@@ -314,7 +310,7 @@ Prevents receiving IMs. Sender is notified.
 @recvim_sec=<y/n>
 ```
 
-**Version:** v1.21
+*v1.21*
 
 Secure version — only accepts exceptions from the same object.
 
@@ -324,7 +320,7 @@ Secure version — only accepts exceptions from the same object.
 @recvim:<UUID_or_group_name>=<rem/add>
 ```
 
-**Version:** v1.01 (group support added v2.9.29)
+*v1.01 (group support added v2.9.29)*
 
 Adds exception to receive IMs from a specific avatar or group.
 
@@ -334,7 +330,7 @@ Adds exception to receive IMs from a specific avatar or group.
 @recvimfrom:<UUID_or_group_name>=<y/n>
 ```
 
-**Version:** v2.3 / v1.25 (group support added v2.9.29)
+*v2.3 / v1.25 (group support added v2.9.29)*
 
 Prevents receiving IMs from a specific avatar or group.
 
