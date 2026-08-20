@@ -22,20 +22,6 @@ While the original RLV is maintained by Marine Kelley and used by viewers like R
 2. Learn the [command syntax](command-reference/version-checking.md)
 3. Browse the [complete command reference](command-reference/version-checking.md)
 
-## Viewer Support
-
-| Viewer | Implementation |
-|--------|---------------|
-| Catznip | RLVa (primary) |
-| Firestorm | RLVa |
-| Alchemy | RLVa |
-| Black Dragon | RLVa |
-| Genesis | RLVa |
-| Singularity | RLVa |
-| RestrainedLove | RLV |
-| Cool VL Viewer | RLV |
-| Kokua | RLV |
-
 ## Source Code Verification
 
 !!! info "Verified Against Source"

@@ -3,7 +3,7 @@
 A comparison of Second Life viewers and their RLV/RLVa support.
 
 !!! info "Viewer Activity"
-    As of 2026, only **Firestorm**, **Alchemy**, **Kokua**, and the **LL official viewer** have received recent updates. Catznip and several other viewers listed below have not been updated in over a year.
+    As of August 2026, some viewers have not received active updates for years. Those are marked as "Stale".
 
 ## Viewer Comparison
 
@@ -12,13 +12,13 @@ A comparison of Second Life viewers and their RLV/RLVa support.
 | **Firestorm** | Popular TPV | RLVa (v2.4.2) | 7.2.5.81383 | ✅ Active | [firestormviewer.org](https://www.firestormviewer.org/) |
 | **Alchemy** | Performance TPV | RLVa (v2.5.0) | 7.1.9.2516-beta | ✅ Active | [alchemyviewer.org](https://alchemyviewer.org/) |
 | **Kokua** | Catznip-based TPV | RLV (v2.09.35.00) | v26_2_0_62339 | ✅ Active | [kokua.atlassian.net](https://kokua.atlassian.net/wiki/spaces/KKA/overview) |
-| **Catznip** | Primary RLVa viewer | RLVa | — | ⚠️ Stale (1+ year) | [catznip.com](https://catznip.com/) |
-| **Black Dragon** | High-fidelity TPV | ~~RLVa~~ Removed | 5.6.0 | ✅ Active | [blackdragon.natwarlal.com](https://blackdragon.natwarlal.com/) |
+| **RestrainedLove** | Original RLV viewer | RLV | — | ✅ Active | [erestraints.com](http://www.erestraints.com/realrestraint/) |
+| **Cool VL Viewer** | Legacy viewer | RLV | v1.32.5 | ✅ Active | [sldev.pages-perso.free.fr](https://sldev.pages-perso.free.fr/index.php) |
+| **LL Official** | Linden Lab viewer | None | — | ✅ Active | [secondlife.com](https://secondlife.com/) |
+| **Black Dragon** | High-fidelity TPV | ~~RLVa~~ Removed | 5.6.0 | ✅ Active | [niranv-sl.blogspot.com](https://niranv-sl.blogspot.com/) |
+| **Catznip** | Primary RLVa viewer | RLVa | — | ⚠️ Stale (1+ year) | [get.catznip.com](https://get.catznip.com/downloads) |
 | **Genesis** | Lightweight TPV | RLVa | — | ⚠️ Stale (1+ year) | [genesisviewer.org](https://genesisviewer.org/) |
 | **Singularity** | Classic-style TPV | RLVa | — | ⚠️ Stale (1+ year) | [singularityviewer.org](https://www.singularityviewer.org/) |
-| **Cool VL Viewer** | Legacy viewer | RLV | v1.32.5 | ✅ Active | [Cool VL Viewer](https://wiki.secondlife.com/wiki/Third_Party_Viewer_Directory/CoolVLViewer) |
-| **RestrainedLove** | Original RLV viewer | RLV | — | ⚠️ Stale (1+ year) | — |
-| **LL Official** | Linden Lab viewer | None | — | ✅ Active | [secondlife.com](https://secondlife.com/) |
 
 !!! note "Black Dragon"
     RLVa was integrated via upstream PR #2830 but was deliberately removed (labelled "Broken RLVa" in commit history). Only XML UI shells and settings remain; no functional RLV/RLVa support.
