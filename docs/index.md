@@ -39,15 +39,18 @@ While the original RLV is maintained by Marine Kelley and used by viewers like R
 ## Source Code Verification
 
 !!! info "Verified Against Source"
-    This wiki has been cross-referenced against three viewer codebases.
+    This wiki has been cross-referenced against four viewer codebases.
 
     | Viewer | Version | RLV/RLVa Version | Type | Source |
     |--------|---------|-----------------|------|--------|
     | Firestorm | 7.2.5.81383 | RLVa 2.4.2 | RLVa | [GitHub](https://github.com/FirestormViewer/phoenix-firestorm) |
     | Alchemy | 7.1.9.2516-beta | RLVa 2.5.0 | RLVa | [GitHub](https://github.com/AlchemyViewer/Alchemy) |
-    | Kokua | MKRLV branch | RLV 2.09.35.00 | RLV | [GitHub](https://github.com/NickyD/Kokua) |
+    | Kokua | v26_2_0_62339 | RLV 2.09.35.00 | RLV | [BitBucket](https://bitbucket.org/kokua/kokua) |
+    | Black Dragon | 5.6.0 | ~~RLVa~~ Removed | None | [GitHub](https://github-gitgud.com/NiranV/Black-Dragon-Viewer) |
 
-    **Kokua** ships in three variants: *No RLV* (no RLV support), *RLV* (standard RestrainedLove), and *FTRLv* (full-time RLV, v26_2_0_62339). This wiki was verified against the RLV branch (`Kokua-MKRLV`).
+    **Kokua** ships in three variants: *No RLV* (no RLV support), *RLV* (standard RestrainedLove), and *FTRLV* (full-time RLV). This wiki was verified against the RLV branch (`Kokua-MKRLV`).
+
+    **Black Dragon** had RLVa integrated via upstream PR #2830 but it was deliberately removed (labelled "Broken RLVa"). Only XML UI shells remain; no functional RLV/RLVa support.
 
     Commands marked with 🧪 are experimental in RLVa (require `RLVaExperimentalCommands`, enabled by default in Firestorm/Alchemy) but standard in RLV (Kokua). Commands marked *(RLV only)* are not available in RLVa viewers.
 
